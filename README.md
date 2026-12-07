@@ -5,7 +5,9 @@
 A portfolio demo for a fictional 100% vegetarian & eggless specialty café in Satellite, Ahmedabad.
 
 **Live demo:** [https://brew-and-butter-cafe.vercel.app](https://brew-and-butter-cafe.vercel.app)
+
 **Admin demo:** [https://brew-and-butter-cafe.vercel.app/admin/login](https://brew-and-butter-cafe.vercel.app/admin/login)
+
 **GitHub:** [https://github.com/Darpan0710/brew-and-butter](https://github.com/Darpan0710/brew-and-butter)
 
 > **About this project:** Brew & Butter is a portfolio demonstration. The café is fictional, online payment is simulated, and the deployed demo stores its data in your own browser. See [How the demo works](#how-the-demo-works) and [Limitations](#limitations).
