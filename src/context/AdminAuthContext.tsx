@@ -1,5 +1,5 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
-import { api, setCsrfToken } from '../lib/api';
+import { api } from '../lib/api';
 import type { AdminUser } from '../types';
 
 interface AdminAuthContextValue {
@@ -23,12 +23,10 @@ export function AdminAuthProvider({ children }: { children: React.ReactNode }) {
       .adminMe()
       .then((res) => {
         if (!active) return;
-        setCsrfToken(res.csrfToken);
         setAdmin(res.admin);
       })
       .catch(() => {
         if (!active) return;
-        setCsrfToken(null);
         setAdmin(null);
       })
       .finally(() => {
@@ -41,7 +39,6 @@ export function AdminAuthProvider({ children }: { children: React.ReactNode }) {
 
   const login = useCallback(async (email: string, password: string) => {
     const res = await api.adminLogin(email, password);
-    setCsrfToken(res.csrfToken);
     setAdmin(res.admin);
   }, []);
 
@@ -51,7 +48,6 @@ export function AdminAuthProvider({ children }: { children: React.ReactNode }) {
     } catch {
       // Ignore if already expired
     } finally {
-      setCsrfToken(null);
       setAdmin(null);
     }
   }, []);

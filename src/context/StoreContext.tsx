@@ -9,7 +9,7 @@ import type {
   StoreSettings,
 } from '../types';
 
-const CACHE_KEY = 'brew_and_butter_bootstrap_cache_v1';
+const LEGACY_CACHE_KEY = 'brew_and_butter_bootstrap_cache_v1';
 
 interface StoreContextValue {
   categories: MenuCategory[];
@@ -26,31 +26,24 @@ interface StoreContextValue {
 const StoreContext = createContext<StoreContextValue | null>(null);
 
 export function StoreProvider({ children }: { children: React.ReactNode }) {
-  const [data, setData] = useState<BootstrapPayload | null>(() => {
-    try {
-      const raw = localStorage.getItem(CACHE_KEY);
-      return raw ? (JSON.parse(raw) as BootstrapPayload) : null;
-    } catch {
-      return null;
-    }
-  });
-  const hasDataRef = useRef(Boolean(data));
-  const [loading, setLoading] = useState(!data);
+  const [data, setData] = useState<BootstrapPayload | null>(null);
+  const hasDataRef = useRef(false);
+  const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [usingCachedData, setUsingCachedData] = useState(false);
 
   const refreshStore = useCallback(async () => {
     try {
       setError(null);
+      try {
+        localStorage.removeItem(LEGACY_CACHE_KEY);
+      } catch {
+        // Ignore storage restrictions
+      }
       const fresh = await api.getBootstrap();
       hasDataRef.current = true;
       setData(fresh);
       setUsingCachedData(false);
-      try {
-        localStorage.setItem(CACHE_KEY, JSON.stringify(fresh));
-      } catch {
-        // Storage quota ignored gracefully
-      }
     } catch (err) {
       if (hasDataRef.current) {
         setUsingCachedData(true);

@@ -212,7 +212,7 @@ export function AdminLoginPage() {
             </div>
 
             <p className="text-[11px] text-[#6E6359] leading-relaxed">
-              For this fictional portfolio demonstration environment only. Server-side verification checks hashed credentials and protects all admin endpoints.
+              For this fictional portfolio demonstration environment only. Demo admin authentication is stored locally in your browser (not production security).
             </p>
           </section>
         </Reveal>

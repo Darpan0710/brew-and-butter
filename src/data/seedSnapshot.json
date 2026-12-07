@@ -1,0 +1,3127 @@
+{
+  "categories": [
+    {
+      "id": "cat-coffee",
+      "name": "Coffee",
+      "slug": "coffee",
+      "description": "Single-origin Chikmagalur Arabica pulled fresh to order with velvety microfoam.",
+      "displayOrder": 1,
+      "visible": true
+    },
+    {
+      "id": "cat-cold-coffee",
+      "name": "Cold Coffee",
+      "slug": "cold-coffee",
+      "description": "Chilled espresso pours, slow-layered milk lattes, and café-blended frappes.",
+      "displayOrder": 2,
+      "visible": true
+    },
+    {
+      "id": "cat-tea",
+      "name": "Tea & Other Beverages",
+      "slug": "tea-and-beverages",
+      "description": "Whole-spice Indian chai, ceremonial matcha, loose-leaf infusions, and house cocoa.",
+      "displayOrder": 3,
+      "visible": true
+    },
+    {
+      "id": "cat-pastries",
+      "name": "Croissants & Pastries",
+      "slug": "croissants-and-pastries",
+      "description": "100% eggless laminated viennoiserie baked every morning with cultured European-style butter.",
+      "displayOrder": 4,
+      "visible": true
+    },
+    {
+      "id": "cat-sandwiches",
+      "name": "Sandwiches & Light Meals",
+      "slug": "sandwiches-and-light-meals",
+      "description": "Toasted sourdough melts, charred paneer, and fresh garden sandwiches made with eggless house sauces.",
+      "displayOrder": 5,
+      "visible": true
+    },
+    {
+      "id": "cat-sides",
+      "name": "Sides & Small Bites",
+      "slug": "sides-and-small-bites",
+      "description": "Crisp table-sharing plates baked and tossed fresh to pair with your brew.",
+      "displayOrder": 6,
+      "visible": true
+    },
+    {
+      "id": "cat-desserts",
+      "name": "Desserts",
+      "slug": "desserts",
+      "description": "Small-batch 100% eggless patisserie classics crafted in our Satellite kitchen.",
+      "displayOrder": 7,
+      "visible": true
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "item-espresso",
+      "categoryId": "cat-coffee",
+      "name": "Espresso",
+      "slug": "espresso",
+      "price": 100,
+      "description": "Concentrated 30ml pull of our house medium-dark roast with toasted hazelnut crema and dark cacao finish.",
+      "image": "/images/menu/espresso.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless · Pure roasted Arabica",
+      "customizations": [
+        {
+          "id": "shot",
+          "name": "Espresso Shot",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "single-shot",
+              "label": "Single Shot (House Standard)",
+              "priceDelta": 0
+            },
+            {
+              "id": "double-shot",
+              "label": "Double Shot (+Bold)",
+              "priceDelta": 40
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-americano",
+      "categoryId": "cat-coffee",
+      "name": "Americano",
+      "slug": "americano",
+      "price": 130,
+      "description": "Double ristretto lengthened with filtered hot water for a crisp, aromatic cup with clean caramel notes.",
+      "image": "/images/menu/americano.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "shot",
+          "name": "Espresso Shot",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "single-shot",
+              "label": "Single Shot (House Standard)",
+              "priceDelta": 0
+            },
+            {
+              "id": "double-shot",
+              "label": "Double Shot (+Bold)",
+              "priceDelta": 40
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "syrup",
+          "name": "Optional Add-Ons",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-espresso",
+              "label": "Additional Espresso Shot",
+              "priceDelta": 40
+            },
+            {
+              "id": "syrup-vanilla",
+              "label": "Madagascar Vanilla Syrup",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-caramel",
+              "label": "Salted Caramel Drizzle",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-hazelnut",
+              "label": "Roasted Hazelnut Syrup",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-cappuccino",
+      "categoryId": "cat-coffee",
+      "name": "Cappuccino",
+      "slug": "cappuccino",
+      "price": 160,
+      "description": "Equal parts rich espresso, steamed milk, and airy microfoam poured with hand-etched rosetta art.",
+      "image": "/images/menu/cappuccino.webp",
+      "available": true,
+      "featured": true,
+      "signature": true,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk Choice",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "regular-milk",
+              "label": "Regular Dairy Milk",
+              "priceDelta": 0
+            },
+            {
+              "id": "oat-milk",
+              "label": "Barista Oat Milk",
+              "priceDelta": 45
+            },
+            {
+              "id": "almond-milk",
+              "label": "Roasted Almond Milk",
+              "priceDelta": 45
+            }
+          ]
+        },
+        {
+          "id": "shot",
+          "name": "Espresso Shot",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "single-shot",
+              "label": "Single Shot (House Standard)",
+              "priceDelta": 0
+            },
+            {
+              "id": "double-shot",
+              "label": "Double Shot (+Bold)",
+              "priceDelta": 40
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "syrup",
+          "name": "Optional Add-Ons",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-espresso",
+              "label": "Additional Espresso Shot",
+              "priceDelta": 40
+            },
+            {
+              "id": "syrup-vanilla",
+              "label": "Madagascar Vanilla Syrup",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-caramel",
+              "label": "Salted Caramel Drizzle",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-hazelnut",
+              "label": "Roasted Hazelnut Syrup",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-cafe-latte",
+      "categoryId": "cat-coffee",
+      "name": "Café Latte",
+      "slug": "cafe-latte",
+      "price": 170,
+      "description": "Silky steamed milk folded into freshly extracted house espresso for a smooth, lingering morning cup.",
+      "image": "/images/menu/cafe-latte.webp",
+      "available": true,
+      "featured": true,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk Choice",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "regular-milk",
+              "label": "Regular Dairy Milk",
+              "priceDelta": 0
+            },
+            {
+              "id": "oat-milk",
+              "label": "Barista Oat Milk",
+              "priceDelta": 45
+            },
+            {
+              "id": "almond-milk",
+              "label": "Roasted Almond Milk",
+              "priceDelta": 45
+            }
+          ]
+        },
+        {
+          "id": "shot",
+          "name": "Espresso Shot",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "single-shot",
+              "label": "Single Shot (House Standard)",
+              "priceDelta": 0
+            },
+            {
+              "id": "double-shot",
+              "label": "Double Shot (+Bold)",
+              "priceDelta": 40
+            }
+          ]
+        },
+        {
+          "id": "temp",
+          "name": "Serving Style",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "hot",
+              "label": "Hot",
+              "priceDelta": 0
+            },
+            {
+              "id": "iced",
+              "label": "Over Ice",
+              "priceDelta": 15
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "syrup",
+          "name": "Optional Add-Ons",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-espresso",
+              "label": "Additional Espresso Shot",
+              "priceDelta": 40
+            },
+            {
+              "id": "syrup-vanilla",
+              "label": "Madagascar Vanilla Syrup",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-caramel",
+              "label": "Salted Caramel Drizzle",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-hazelnut",
+              "label": "Roasted Hazelnut Syrup",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-flat-white",
+      "categoryId": "cat-coffee",
+      "name": "Flat White",
+      "slug": "flat-white",
+      "price": 180,
+      "description": "Double ristretto crowned with glossy, finely textured microfoam for a forward coffee flavour.",
+      "image": "/images/menu/flat-white.webp",
+      "available": true,
+      "featured": false,
+      "signature": true,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk Choice",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "regular-milk",
+              "label": "Regular Dairy Milk",
+              "priceDelta": 0
+            },
+            {
+              "id": "oat-milk",
+              "label": "Barista Oat Milk",
+              "priceDelta": 45
+            },
+            {
+              "id": "almond-milk",
+              "label": "Roasted Almond Milk",
+              "priceDelta": 45
+            }
+          ]
+        },
+        {
+          "id": "shot",
+          "name": "Espresso Shot",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "single-shot",
+              "label": "Single Shot (House Standard)",
+              "priceDelta": 0
+            },
+            {
+              "id": "double-shot",
+              "label": "Double Shot (+Bold)",
+              "priceDelta": 40
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-mocha",
+      "categoryId": "cat-coffee",
+      "name": "Mocha",
+      "slug": "mocha",
+      "price": 190,
+      "description": "House espresso whisked with 55% dark chocolate ganache and velvety steamed milk.",
+      "image": "/images/menu/mocha.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless · Contains dairy",
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk Choice",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "regular-milk",
+              "label": "Regular Dairy Milk",
+              "priceDelta": 0
+            },
+            {
+              "id": "oat-milk",
+              "label": "Barista Oat Milk",
+              "priceDelta": 45
+            },
+            {
+              "id": "almond-milk",
+              "label": "Roasted Almond Milk",
+              "priceDelta": 45
+            }
+          ]
+        },
+        {
+          "id": "shot",
+          "name": "Espresso Shot",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "single-shot",
+              "label": "Single Shot (House Standard)",
+              "priceDelta": 0
+            },
+            {
+              "id": "double-shot",
+              "label": "Double Shot (+Bold)",
+              "priceDelta": 40
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "syrup",
+          "name": "Optional Add-Ons",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-espresso",
+              "label": "Additional Espresso Shot",
+              "priceDelta": 40
+            },
+            {
+              "id": "syrup-vanilla",
+              "label": "Madagascar Vanilla Syrup",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-caramel",
+              "label": "Salted Caramel Drizzle",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-hazelnut",
+              "label": "Roasted Hazelnut Syrup",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-caramel-latte",
+      "categoryId": "cat-coffee",
+      "name": "Caramel Latte",
+      "slug": "caramel-latte",
+      "price": 200,
+      "description": "Espresso and textured milk layered with slow-cooked house salted caramel.",
+      "image": "/images/menu/caramel-latte.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk Choice",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "regular-milk",
+              "label": "Regular Dairy Milk",
+              "priceDelta": 0
+            },
+            {
+              "id": "oat-milk",
+              "label": "Barista Oat Milk",
+              "priceDelta": 45
+            },
+            {
+              "id": "almond-milk",
+              "label": "Roasted Almond Milk",
+              "priceDelta": 45
+            }
+          ]
+        },
+        {
+          "id": "shot",
+          "name": "Espresso Shot",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "single-shot",
+              "label": "Single Shot (House Standard)",
+              "priceDelta": 0
+            },
+            {
+              "id": "double-shot",
+              "label": "Double Shot (+Bold)",
+              "priceDelta": 40
+            }
+          ]
+        },
+        {
+          "id": "temp",
+          "name": "Serving Style",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "hot",
+              "label": "Hot",
+              "priceDelta": 0
+            },
+            {
+              "id": "iced",
+              "label": "Over Ice",
+              "priceDelta": 15
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "syrup",
+          "name": "Optional Add-Ons",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-espresso",
+              "label": "Additional Espresso Shot",
+              "priceDelta": 40
+            },
+            {
+              "id": "syrup-vanilla",
+              "label": "Madagascar Vanilla Syrup",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-caramel",
+              "label": "Salted Caramel Drizzle",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-hazelnut",
+              "label": "Roasted Hazelnut Syrup",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-vanilla-latte",
+      "categoryId": "cat-coffee",
+      "name": "Vanilla Latte",
+      "slug": "vanilla-latte",
+      "price": 190,
+      "description": "Aromatic Madagascar vanilla bean infusion paired with balanced house espresso and steamed milk.",
+      "image": "/images/menu/vanilla-latte.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk Choice",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "regular-milk",
+              "label": "Regular Dairy Milk",
+              "priceDelta": 0
+            },
+            {
+              "id": "oat-milk",
+              "label": "Barista Oat Milk",
+              "priceDelta": 45
+            },
+            {
+              "id": "almond-milk",
+              "label": "Roasted Almond Milk",
+              "priceDelta": 45
+            }
+          ]
+        },
+        {
+          "id": "shot",
+          "name": "Espresso Shot",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "single-shot",
+              "label": "Single Shot (House Standard)",
+              "priceDelta": 0
+            },
+            {
+              "id": "double-shot",
+              "label": "Double Shot (+Bold)",
+              "priceDelta": 40
+            }
+          ]
+        },
+        {
+          "id": "temp",
+          "name": "Serving Style",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "hot",
+              "label": "Hot",
+              "priceDelta": 0
+            },
+            {
+              "id": "iced",
+              "label": "Over Ice",
+              "priceDelta": 15
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "syrup",
+          "name": "Optional Add-Ons",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-espresso",
+              "label": "Additional Espresso Shot",
+              "priceDelta": 40
+            },
+            {
+              "id": "syrup-vanilla",
+              "label": "Madagascar Vanilla Syrup",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-caramel",
+              "label": "Salted Caramel Drizzle",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-hazelnut",
+              "label": "Roasted Hazelnut Syrup",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-iced-americano",
+      "categoryId": "cat-cold-coffee",
+      "name": "Iced Americano",
+      "slug": "iced-americano",
+      "price": 150,
+      "description": "Bright double espresso chilled rapidly over crystal ice and cold filtered water.",
+      "image": "/images/menu/iced-americano.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "shot",
+          "name": "Espresso Shot",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "single-shot",
+              "label": "Single Shot (House Standard)",
+              "priceDelta": 0
+            },
+            {
+              "id": "double-shot",
+              "label": "Double Shot (+Bold)",
+              "priceDelta": 40
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "syrup",
+          "name": "Optional Add-Ons",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-espresso",
+              "label": "Additional Espresso Shot",
+              "priceDelta": 40
+            },
+            {
+              "id": "syrup-vanilla",
+              "label": "Madagascar Vanilla Syrup",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-caramel",
+              "label": "Salted Caramel Drizzle",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-hazelnut",
+              "label": "Roasted Hazelnut Syrup",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-iced-latte",
+      "categoryId": "cat-cold-coffee",
+      "name": "Iced Latte",
+      "slug": "iced-latte",
+      "price": 180,
+      "description": "Freshly pulled espresso cascaded over chilled milk and clear ice cubes.",
+      "image": "/images/menu/iced-latte.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk Choice",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "regular-milk",
+              "label": "Regular Dairy Milk",
+              "priceDelta": 0
+            },
+            {
+              "id": "oat-milk",
+              "label": "Barista Oat Milk",
+              "priceDelta": 45
+            },
+            {
+              "id": "almond-milk",
+              "label": "Roasted Almond Milk",
+              "priceDelta": 45
+            }
+          ]
+        },
+        {
+          "id": "shot",
+          "name": "Espresso Shot",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "single-shot",
+              "label": "Single Shot (House Standard)",
+              "priceDelta": 0
+            },
+            {
+              "id": "double-shot",
+              "label": "Double Shot (+Bold)",
+              "priceDelta": 40
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "syrup",
+          "name": "Optional Add-Ons",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-espresso",
+              "label": "Additional Espresso Shot",
+              "priceDelta": 40
+            },
+            {
+              "id": "syrup-vanilla",
+              "label": "Madagascar Vanilla Syrup",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-caramel",
+              "label": "Salted Caramel Drizzle",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-hazelnut",
+              "label": "Roasted Hazelnut Syrup",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-cold-coffee",
+      "categoryId": "cat-cold-coffee",
+      "name": "Cold Coffee",
+      "slug": "cold-coffee",
+      "price": 180,
+      "description": "Classic Ahmedabad-favourite creamy café cold coffee blended frothy with house espresso.",
+      "image": "/images/menu/cold-coffee.webp",
+      "available": true,
+      "featured": true,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk Choice",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "regular-milk",
+              "label": "Regular Dairy Milk",
+              "priceDelta": 0
+            },
+            {
+              "id": "oat-milk",
+              "label": "Barista Oat Milk",
+              "priceDelta": 45
+            },
+            {
+              "id": "almond-milk",
+              "label": "Roasted Almond Milk",
+              "priceDelta": 45
+            }
+          ]
+        },
+        {
+          "id": "shot",
+          "name": "Espresso Shot",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "single-shot",
+              "label": "Single Shot (House Standard)",
+              "priceDelta": 0
+            },
+            {
+              "id": "double-shot",
+              "label": "Double Shot (+Bold)",
+              "priceDelta": 40
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "syrup",
+          "name": "Optional Add-Ons",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-espresso",
+              "label": "Additional Espresso Shot",
+              "priceDelta": 40
+            },
+            {
+              "id": "syrup-vanilla",
+              "label": "Madagascar Vanilla Syrup",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-caramel",
+              "label": "Salted Caramel Drizzle",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-hazelnut",
+              "label": "Roasted Hazelnut Syrup",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-spanish-latte",
+      "categoryId": "cat-cold-coffee",
+      "name": "Spanish Latte",
+      "slug": "spanish-latte",
+      "price": 210,
+      "description": "Sweetened condensed milk base, chilled velvety milk, and bold espresso layered over ice.",
+      "image": "/images/menu/spanish-latte.webp",
+      "available": true,
+      "featured": true,
+      "signature": true,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk Choice",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "regular-milk",
+              "label": "Regular Dairy Milk",
+              "priceDelta": 0
+            },
+            {
+              "id": "oat-milk",
+              "label": "Barista Oat Milk",
+              "priceDelta": 45
+            },
+            {
+              "id": "almond-milk",
+              "label": "Roasted Almond Milk",
+              "priceDelta": 45
+            }
+          ]
+        },
+        {
+          "id": "shot",
+          "name": "Espresso Shot",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "single-shot",
+              "label": "Single Shot (House Standard)",
+              "priceDelta": 0
+            },
+            {
+              "id": "double-shot",
+              "label": "Double Shot (+Bold)",
+              "priceDelta": 40
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-iced-mocha",
+      "categoryId": "cat-cold-coffee",
+      "name": "Iced Mocha",
+      "slug": "iced-mocha",
+      "price": 220,
+      "description": "Chilled dark chocolate espresso shaken with cold milk and finished with cocoa dust.",
+      "image": "/images/menu/iced-mocha.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk Choice",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "regular-milk",
+              "label": "Regular Dairy Milk",
+              "priceDelta": 0
+            },
+            {
+              "id": "oat-milk",
+              "label": "Barista Oat Milk",
+              "priceDelta": 45
+            },
+            {
+              "id": "almond-milk",
+              "label": "Roasted Almond Milk",
+              "priceDelta": 45
+            }
+          ]
+        },
+        {
+          "id": "shot",
+          "name": "Espresso Shot",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "single-shot",
+              "label": "Single Shot (House Standard)",
+              "priceDelta": 0
+            },
+            {
+              "id": "double-shot",
+              "label": "Double Shot (+Bold)",
+              "priceDelta": 40
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "syrup",
+          "name": "Optional Add-Ons",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-espresso",
+              "label": "Additional Espresso Shot",
+              "priceDelta": 40
+            },
+            {
+              "id": "syrup-vanilla",
+              "label": "Madagascar Vanilla Syrup",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-caramel",
+              "label": "Salted Caramel Drizzle",
+              "priceDelta": 30
+            },
+            {
+              "id": "syrup-hazelnut",
+              "label": "Roasted Hazelnut Syrup",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-caramel-frappe",
+      "categoryId": "cat-cold-coffee",
+      "name": "Caramel Frappe",
+      "slug": "caramel-frappe",
+      "price": 230,
+      "description": "Ice-blended espresso and butterscotch caramel topped with eggless whipped cream and caramel ribbons.",
+      "image": "/images/menu/caramel-frappe.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk Choice",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "regular-milk",
+              "label": "Regular Dairy Milk",
+              "priceDelta": 0
+            },
+            {
+              "id": "oat-milk",
+              "label": "Barista Oat Milk",
+              "priceDelta": 45
+            },
+            {
+              "id": "almond-milk",
+              "label": "Roasted Almond Milk",
+              "priceDelta": 45
+            }
+          ]
+        },
+        {
+          "id": "shot",
+          "name": "Espresso Shot",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "single-shot",
+              "label": "Single Shot (House Standard)",
+              "priceDelta": 0
+            },
+            {
+              "id": "double-shot",
+              "label": "Double Shot (+Bold)",
+              "priceDelta": 40
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-masala-chai",
+      "categoryId": "cat-tea",
+      "name": "Masala Chai",
+      "slug": "masala-chai",
+      "price": 90,
+      "description": "Assam CTC simmered with crushed green cardamom, fresh ginger, cinnamon, and whole milk.",
+      "image": "/images/menu/masala-chai.webp",
+      "available": true,
+      "featured": false,
+      "signature": true,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk Choice",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "regular-milk",
+              "label": "Regular Dairy Milk",
+              "priceDelta": 0
+            },
+            {
+              "id": "oat-milk",
+              "label": "Barista Oat Milk",
+              "priceDelta": 45
+            },
+            {
+              "id": "almond-milk",
+              "label": "Roasted Almond Milk",
+              "priceDelta": 45
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-english-breakfast-tea",
+      "categoryId": "cat-tea",
+      "name": "English Breakfast Tea",
+      "slug": "english-breakfast-tea",
+      "price": 120,
+      "description": "Full-bodied malty black tea leaves steeped in porcelain pots, served with warm milk on the side.",
+      "image": "/images/menu/english-breakfast-tea.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "tea-notes",
+          "name": "Brew Preference",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "tea-standard",
+              "label": "Standard Brew",
+              "priceDelta": 0
+            },
+            {
+              "id": "tea-strong",
+              "label": "Strong Steep",
+              "priceDelta": 0
+            },
+            {
+              "id": "tea-honey",
+              "label": "Side of Wildflower Honey",
+              "priceDelta": 20
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-green-tea",
+      "categoryId": "cat-tea",
+      "name": "Green Tea",
+      "slug": "green-tea",
+      "price": 110,
+      "description": "Delicate whole-leaf Himalayan green tea brewed at 80°C for a clean, floral finish.",
+      "image": "/images/menu/green-tea.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "tea-notes",
+          "name": "Brew Preference",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "tea-standard",
+              "label": "Standard Brew",
+              "priceDelta": 0
+            },
+            {
+              "id": "tea-strong",
+              "label": "Strong Steep",
+              "priceDelta": 0
+            },
+            {
+              "id": "tea-honey",
+              "label": "Side of Wildflower Honey",
+              "priceDelta": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-hot-chocolate",
+      "categoryId": "cat-tea",
+      "name": "Hot Chocolate",
+      "slug": "hot-chocolate",
+      "price": 180,
+      "description": "Thick, European-style drinking chocolate melted from 55% Belgian couverture and steamed milk.",
+      "image": "/images/menu/hot-chocolate.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk Choice",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "regular-milk",
+              "label": "Regular Dairy Milk",
+              "priceDelta": 0
+            },
+            {
+              "id": "oat-milk",
+              "label": "Barista Oat Milk",
+              "priceDelta": 45
+            },
+            {
+              "id": "almond-milk",
+              "label": "Roasted Almond Milk",
+              "priceDelta": 45
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-iced-matcha-latte",
+      "categoryId": "cat-tea",
+      "name": "Iced Matcha Latte",
+      "slug": "iced-matcha-latte",
+      "price": 220,
+      "description": "Stone-milled Uji ceremonial matcha whisked smooth and poured over chilled milk and ice.",
+      "image": "/images/menu/iced-matcha-latte.webp",
+      "available": true,
+      "featured": true,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk Choice",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "regular-milk",
+              "label": "Regular Dairy Milk",
+              "priceDelta": 0
+            },
+            {
+              "id": "oat-milk",
+              "label": "Barista Oat Milk",
+              "priceDelta": 45
+            },
+            {
+              "id": "almond-milk",
+              "label": "Roasted Almond Milk",
+              "priceDelta": 45
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-fresh-lemonade",
+      "categoryId": "cat-tea",
+      "name": "Fresh Lemonade",
+      "slug": "fresh-lemonade",
+      "price": 140,
+      "description": "Hand-pressed lime juice, muddled garden mint, cane syrup, and chilled sparkling water.",
+      "image": "/images/menu/fresh-lemonade.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "sweetness",
+          "name": "Sweetness Level",
+          "type": "single",
+          "required": false,
+          "options": [
+            {
+              "id": "sweet-regular",
+              "label": "Balanced (Default)",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-less",
+              "label": "Less Sweet",
+              "priceDelta": 0
+            },
+            {
+              "id": "sweet-unsweetened",
+              "label": "Unsweetened",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-butter-croissant",
+      "categoryId": "cat-pastries",
+      "name": "Butter Croissant",
+      "slug": "butter-croissant",
+      "price": 130,
+      "description": "27-layer eggless laminated pastry made with cultured butter, baked to a shattering golden honeycomb crumb.",
+      "image": "/images/menu/butter-croissant.webp",
+      "available": true,
+      "featured": true,
+      "signature": true,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless bakery recipe (no egg wash)",
+      "customizations": [
+        {
+          "id": "pastry-serve",
+          "name": "Serving Preference",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "warmed",
+              "label": "Warmed in Oven",
+              "priceDelta": 0
+            },
+            {
+              "id": "room-temp",
+              "label": "Room Temperature",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "pastry-addons",
+          "name": "Optional Accompaniments",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "cultured-butter",
+              "label": "Whipped Cultured Butter",
+              "priceDelta": 25
+            },
+            {
+              "id": "berry-compote",
+              "label": "House Berry Compote",
+              "priceDelta": 35
+            },
+            {
+              "id": "chocolate-dip",
+              "label": "Warm Dark Chocolate Dip",
+              "priceDelta": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-chocolate-croissant",
+      "categoryId": "cat-pastries",
+      "name": "Chocolate Croissant",
+      "slug": "chocolate-croissant",
+      "price": 160,
+      "description": "Crisp butter-laminated eggless croissant filled with velvety dark chocolate ganache and cocoa glaze.",
+      "image": "/images/menu/chocolate-croissant.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless bakery recipe (milk-glazed)",
+      "customizations": [
+        {
+          "id": "pastry-serve",
+          "name": "Serving Preference",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "warmed",
+              "label": "Warmed in Oven",
+              "priceDelta": 0
+            },
+            {
+              "id": "room-temp",
+              "label": "Room Temperature",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "pastry-addons",
+          "name": "Optional Accompaniments",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "cultured-butter",
+              "label": "Whipped Cultured Butter",
+              "priceDelta": 25
+            },
+            {
+              "id": "berry-compote",
+              "label": "House Berry Compote",
+              "priceDelta": 35
+            },
+            {
+              "id": "chocolate-dip",
+              "label": "Warm Dark Chocolate Dip",
+              "priceDelta": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-almond-croissant",
+      "categoryId": "cat-pastries",
+      "name": "Almond Croissant",
+      "slug": "almond-croissant",
+      "price": 190,
+      "description": "Twice-baked eggless croissant layered with house almond frangipane, toasted flaked almonds, and snow sugar.",
+      "image": "/images/menu/almond-croissant.webp",
+      "available": true,
+      "featured": true,
+      "signature": true,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless almond cream & glaze · Contains nuts",
+      "customizations": [
+        {
+          "id": "pastry-serve",
+          "name": "Serving Preference",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "warmed",
+              "label": "Warmed in Oven",
+              "priceDelta": 0
+            },
+            {
+              "id": "room-temp",
+              "label": "Room Temperature",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "pastry-addons",
+          "name": "Optional Accompaniments",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "cultured-butter",
+              "label": "Whipped Cultured Butter",
+              "priceDelta": 25
+            },
+            {
+              "id": "berry-compote",
+              "label": "House Berry Compote",
+              "priceDelta": 35
+            },
+            {
+              "id": "chocolate-dip",
+              "label": "Warm Dark Chocolate Dip",
+              "priceDelta": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-cinnamon-roll",
+      "categoryId": "cat-pastries",
+      "name": "Cinnamon Roll",
+      "slug": "cinnamon-roll",
+      "price": 170,
+      "description": "Pillow-soft eggless brioche spiral swirled with Ceylon cinnamon brown butter and vanilla cream-cheese glaze.",
+      "image": "/images/menu/cinnamon-roll.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless brioche dough",
+      "customizations": [
+        {
+          "id": "pastry-serve",
+          "name": "Serving Preference",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "warmed",
+              "label": "Warmed in Oven",
+              "priceDelta": 0
+            },
+            {
+              "id": "room-temp",
+              "label": "Room Temperature",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "pastry-addons",
+          "name": "Optional Accompaniments",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "cultured-butter",
+              "label": "Whipped Cultured Butter",
+              "priceDelta": 25
+            },
+            {
+              "id": "berry-compote",
+              "label": "House Berry Compote",
+              "priceDelta": 35
+            },
+            {
+              "id": "chocolate-dip",
+              "label": "Warm Dark Chocolate Dip",
+              "priceDelta": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-danish-pastry",
+      "categoryId": "cat-pastries",
+      "name": "Danish Pastry",
+      "slug": "danish-pastry",
+      "price": 180,
+      "description": "Flaky eggless laminated pastry cradling vanilla bean custard and seasonal fruit compote.",
+      "image": "/images/menu/danish-pastry.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless vanilla custard",
+      "customizations": [
+        {
+          "id": "pastry-serve",
+          "name": "Serving Preference",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "warmed",
+              "label": "Warmed in Oven",
+              "priceDelta": 0
+            },
+            {
+              "id": "room-temp",
+              "label": "Room Temperature",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "pastry-addons",
+          "name": "Optional Accompaniments",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "cultured-butter",
+              "label": "Whipped Cultured Butter",
+              "priceDelta": 25
+            },
+            {
+              "id": "berry-compote",
+              "label": "House Berry Compote",
+              "priceDelta": 35
+            },
+            {
+              "id": "chocolate-dip",
+              "label": "Warm Dark Chocolate Dip",
+              "priceDelta": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-pain-au-chocolat",
+      "categoryId": "cat-pastries",
+      "name": "Pain au Chocolat",
+      "slug": "pain-au-chocolat",
+      "price": 170,
+      "description": "Classic rectangular eggless viennoiserie wrapped around twin batons of 54% Belgian dark chocolate.",
+      "image": "/images/menu/pain-au-chocolat.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless bakery recipe",
+      "customizations": [
+        {
+          "id": "pastry-serve",
+          "name": "Serving Preference",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "warmed",
+              "label": "Warmed in Oven",
+              "priceDelta": 0
+            },
+            {
+              "id": "room-temp",
+              "label": "Room Temperature",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "pastry-addons",
+          "name": "Optional Accompaniments",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "cultured-butter",
+              "label": "Whipped Cultured Butter",
+              "priceDelta": 25
+            },
+            {
+              "id": "berry-compote",
+              "label": "House Berry Compote",
+              "priceDelta": 35
+            },
+            {
+              "id": "chocolate-dip",
+              "label": "Warm Dark Chocolate Dip",
+              "priceDelta": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-classic-grilled-cheese",
+      "categoryId": "cat-sandwiches",
+      "name": "Classic Grilled Cheese",
+      "slug": "classic-grilled-cheese",
+      "price": 190,
+      "description": "Thick-cut country sourdough griddled in garlic herb butter with aged cheddar, mozzarella, and Dijon mustard.",
+      "image": "/images/menu/classic-grilled-cheese.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless bread & spread",
+      "customizations": [
+        {
+          "id": "sandwich-addons",
+          "name": "Customise Your Meal",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-cheese",
+              "label": "Extra Aged Cheddar / Mozzarella",
+              "priceDelta": 40
+            },
+            {
+              "id": "extra-filling",
+              "label": "Double Signature Filling",
+              "priceDelta": 55
+            },
+            {
+              "id": "jalapeno-olives",
+              "label": "Pickled Jalapeños & Olives",
+              "priceDelta": 25
+            },
+            {
+              "id": "gluten-light-sourdough",
+              "label": "Artisan Multigrain Sourdough Upgrade",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-veg-club-sandwich",
+      "categoryId": "cat-sandwiches",
+      "name": "Veg Club Sandwich",
+      "slug": "veg-club-sandwich",
+      "price": 220,
+      "description": "Triple-decker toasted sandwich stacked with crisp cucumber, vine tomato, spiced coleslaw, cheddar, and eggless herb mayo.",
+      "image": "/images/menu/veg-club-sandwich.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Made with house eggless mayo",
+      "customizations": [
+        {
+          "id": "sandwich-addons",
+          "name": "Customise Your Meal",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-cheese",
+              "label": "Extra Aged Cheddar / Mozzarella",
+              "priceDelta": 40
+            },
+            {
+              "id": "extra-filling",
+              "label": "Double Signature Filling",
+              "priceDelta": 55
+            },
+            {
+              "id": "jalapeno-olives",
+              "label": "Pickled Jalapeños & Olives",
+              "priceDelta": 25
+            },
+            {
+              "id": "gluten-light-sourdough",
+              "label": "Artisan Multigrain Sourdough Upgrade",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-paneer-tikka-sandwich",
+      "categoryId": "cat-sandwiches",
+      "name": "Paneer Tikka Sandwich",
+      "slug": "paneer-tikka-sandwich",
+      "price": 240,
+      "description": "Tandoori-spiced charred malai paneer, pickled red onions, mint chutney, and melted cheese pressed on sourdough.",
+      "image": "/images/menu/paneer-tikka-sandwich.webp",
+      "available": true,
+      "featured": true,
+      "signature": true,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless house chutneys & marinade",
+      "customizations": [
+        {
+          "id": "sandwich-addons",
+          "name": "Customise Your Meal",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-cheese",
+              "label": "Extra Aged Cheddar / Mozzarella",
+              "priceDelta": 40
+            },
+            {
+              "id": "extra-filling",
+              "label": "Double Signature Filling",
+              "priceDelta": 55
+            },
+            {
+              "id": "jalapeno-olives",
+              "label": "Pickled Jalapeños & Olives",
+              "priceDelta": 25
+            },
+            {
+              "id": "gluten-light-sourdough",
+              "label": "Artisan Multigrain Sourdough Upgrade",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-pesto-vegetable-sandwich",
+      "categoryId": "cat-sandwiches",
+      "name": "Pesto Vegetable Sandwich",
+      "slug": "pesto-vegetable-sandwich",
+      "price": 230,
+      "description": "Chargrilled zucchini, roasted bell peppers, fresh mozzarella, and basil-walnut pesto pressed crisp.",
+      "image": "/images/menu/pesto-vegetable-sandwich.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless · Contains walnuts",
+      "customizations": [
+        {
+          "id": "sandwich-addons",
+          "name": "Customise Your Meal",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-cheese",
+              "label": "Extra Aged Cheddar / Mozzarella",
+              "priceDelta": 40
+            },
+            {
+              "id": "extra-filling",
+              "label": "Double Signature Filling",
+              "priceDelta": 55
+            },
+            {
+              "id": "jalapeno-olives",
+              "label": "Pickled Jalapeños & Olives",
+              "priceDelta": 25
+            },
+            {
+              "id": "gluten-light-sourdough",
+              "label": "Artisan Multigrain Sourdough Upgrade",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-avocado-toast",
+      "categoryId": "cat-sandwiches",
+      "name": "Avocado Toast",
+      "slug": "avocado-toast",
+      "price": 260,
+      "description": "Smashed Hass avocado with sea salt, lime zest, confit cherry tomatoes, microgreens, and toasted sesame on sourdough.",
+      "image": "/images/menu/avocado-toast.webp",
+      "available": true,
+      "featured": true,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless · Plant-forward sourdough",
+      "customizations": [
+        {
+          "id": "sandwich-addons",
+          "name": "Customise Your Meal",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-cheese",
+              "label": "Extra Aged Cheddar / Mozzarella",
+              "priceDelta": 40
+            },
+            {
+              "id": "extra-filling",
+              "label": "Double Signature Filling",
+              "priceDelta": 55
+            },
+            {
+              "id": "jalapeno-olives",
+              "label": "Pickled Jalapeños & Olives",
+              "priceDelta": 25
+            },
+            {
+              "id": "gluten-light-sourdough",
+              "label": "Artisan Multigrain Sourdough Upgrade",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-margherita-toastie",
+      "categoryId": "cat-sandwiches",
+      "name": "Margherita Toastie",
+      "slug": "margherita-toastie",
+      "price": 210,
+      "description": "Slow-simmered San Marzano tomato passata, fresh buffalo mozzarella, and torn sweet basil grilled golden.",
+      "image": "/images/menu/margherita-toastie.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "sandwich-addons",
+          "name": "Customise Your Meal",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "extra-cheese",
+              "label": "Extra Aged Cheddar / Mozzarella",
+              "priceDelta": 40
+            },
+            {
+              "id": "extra-filling",
+              "label": "Double Signature Filling",
+              "priceDelta": 55
+            },
+            {
+              "id": "jalapeno-olives",
+              "label": "Pickled Jalapeños & Olives",
+              "priceDelta": 25
+            },
+            {
+              "id": "gluten-light-sourdough",
+              "label": "Artisan Multigrain Sourdough Upgrade",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-classic-french-fries",
+      "categoryId": "cat-sides",
+      "name": "Classic French Fries",
+      "slug": "classic-french-fries",
+      "price": 130,
+      "description": "Twice-cooked skin-on golden potato fries tossed in flaky sea salt, served with house tomato ketchup.",
+      "image": "/images/menu/classic-french-fries.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless · Fried in dedicated veg oil",
+      "customizations": [
+        {
+          "id": "sides-addons",
+          "name": "Dips & Toppings",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "truffle-aioli",
+              "label": "Eggless Garlic Herb Dip",
+              "priceDelta": 25
+            },
+            {
+              "id": "cheese-sauce",
+              "label": "Warm Cheddar Cheese Dip",
+              "priceDelta": 35
+            },
+            {
+              "id": "extra-peri-dust",
+              "label": "Extra Peri Peri Spice Dust",
+              "priceDelta": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-peri-peri-fries",
+      "categoryId": "cat-sides",
+      "name": "Peri Peri Fries",
+      "slug": "peri-peri-fries",
+      "price": 150,
+      "description": "Crisp golden fries dusted generously with smoked paprika, bird’s-eye chilli, citrus, and garlic peri-peri spice.",
+      "image": "/images/menu/peri-peri-fries.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "sides-addons",
+          "name": "Dips & Toppings",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "truffle-aioli",
+              "label": "Eggless Garlic Herb Dip",
+              "priceDelta": 25
+            },
+            {
+              "id": "cheese-sauce",
+              "label": "Warm Cheddar Cheese Dip",
+              "priceDelta": 35
+            },
+            {
+              "id": "extra-peri-dust",
+              "label": "Extra Peri Peri Spice Dust",
+              "priceDelta": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-garlic-bread",
+      "categoryId": "cat-sides",
+      "name": "Garlic Bread",
+      "slug": "garlic-bread",
+      "price": 140,
+      "description": "Artisan French baguette brushed with roasted garlic confit, parsley, and cultured salted butter, baked crisp.",
+      "image": "/images/menu/garlic-bread.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "sides-addons",
+          "name": "Dips & Toppings",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "truffle-aioli",
+              "label": "Eggless Garlic Herb Dip",
+              "priceDelta": 25
+            },
+            {
+              "id": "cheese-sauce",
+              "label": "Warm Cheddar Cheese Dip",
+              "priceDelta": 35
+            },
+            {
+              "id": "extra-peri-dust",
+              "label": "Extra Peri Peri Spice Dust",
+              "priceDelta": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-cheesy-garlic-bread",
+      "categoryId": "cat-sides",
+      "name": "Cheesy Garlic Bread",
+      "slug": "cheesy-garlic-bread",
+      "price": 180,
+      "description": "Roasted garlic herb baguette broiled under a bubbling blanket of mozzarella, cheddar, and oregano.",
+      "image": "/images/menu/cheesy-garlic-bread.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless",
+      "customizations": [
+        {
+          "id": "sides-addons",
+          "name": "Dips & Toppings",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "truffle-aioli",
+              "label": "Eggless Garlic Herb Dip",
+              "priceDelta": 25
+            },
+            {
+              "id": "cheese-sauce",
+              "label": "Warm Cheddar Cheese Dip",
+              "priceDelta": 35
+            },
+            {
+              "id": "extra-peri-dust",
+              "label": "Extra Peri Peri Spice Dust",
+              "priceDelta": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-potato-wedges",
+      "categoryId": "cat-sides",
+      "name": "Potato Wedges",
+      "slug": "potato-wedges",
+      "price": 160,
+      "description": "Thick-cut seasoned potato wedges roasted crisp with rosemary, cracked black pepper, and garlic herb dip.",
+      "image": "/images/menu/potato-wedges.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless dip included",
+      "customizations": [
+        {
+          "id": "sides-addons",
+          "name": "Dips & Toppings",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "truffle-aioli",
+              "label": "Eggless Garlic Herb Dip",
+              "priceDelta": 25
+            },
+            {
+              "id": "cheese-sauce",
+              "label": "Warm Cheddar Cheese Dip",
+              "priceDelta": 35
+            },
+            {
+              "id": "extra-peri-dust",
+              "label": "Extra Peri Peri Spice Dust",
+              "priceDelta": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-new-york-cheesecake",
+      "categoryId": "cat-desserts",
+      "name": "New York Cheesecake",
+      "slug": "new-york-cheesecake",
+      "price": 220,
+      "description": "Velvety slow-baked eggless cream-cheese cake resting on a toasted digestive butter crust.",
+      "image": "/images/menu/new-york-cheesecake.webp",
+      "available": true,
+      "featured": true,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · 100% Eggless baked cheesecake",
+      "customizations": [
+        {
+          "id": "dessert-addons",
+          "name": "Optional Toppings",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "vanilla-gelato",
+              "label": "Eggless Madagascar Vanilla Scoop",
+              "priceDelta": 55
+            },
+            {
+              "id": "hot-fudge",
+              "label": "Warm Belgian Chocolate Ganache",
+              "priceDelta": 40
+            },
+            {
+              "id": "toasted-nuts",
+              "label": "Toasted Almond & Hazelnut Crunch",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-chocolate-brownie",
+      "categoryId": "cat-desserts",
+      "name": "Chocolate Brownie",
+      "slug": "chocolate-brownie",
+      "price": 170,
+      "description": "Dense, crinkle-top eggless fudge brownie made with 60% dark couverture chocolate and sea salt.",
+      "image": "/images/menu/chocolate-brownie.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless recipe",
+      "customizations": [
+        {
+          "id": "pastry-serve",
+          "name": "Serving Preference",
+          "type": "single",
+          "required": true,
+          "options": [
+            {
+              "id": "warmed",
+              "label": "Warmed in Oven",
+              "priceDelta": 0
+            },
+            {
+              "id": "room-temp",
+              "label": "Room Temperature",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "id": "dessert-addons",
+          "name": "Optional Toppings",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "vanilla-gelato",
+              "label": "Eggless Madagascar Vanilla Scoop",
+              "priceDelta": 55
+            },
+            {
+              "id": "hot-fudge",
+              "label": "Warm Belgian Chocolate Ganache",
+              "priceDelta": 40
+            },
+            {
+              "id": "toasted-nuts",
+              "label": "Toasted Almond & Hazelnut Crunch",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-tiramisu",
+      "categoryId": "cat-desserts",
+      "name": "Tiramisu",
+      "slug": "tiramisu",
+      "price": 240,
+      "description": "House-baked eggless savoiardi soaked in fresh espresso, layered with whipped mascarpone and Valrhona cocoa.",
+      "image": "/images/menu/tiramisu.webp",
+      "available": true,
+      "featured": true,
+      "signature": true,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless mascarpone cream & alcohol-free",
+      "customizations": [
+        {
+          "id": "dessert-addons",
+          "name": "Optional Toppings",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "vanilla-gelato",
+              "label": "Eggless Madagascar Vanilla Scoop",
+              "priceDelta": 55
+            },
+            {
+              "id": "hot-fudge",
+              "label": "Warm Belgian Chocolate Ganache",
+              "priceDelta": 40
+            },
+            {
+              "id": "toasted-nuts",
+              "label": "Toasted Almond & Hazelnut Crunch",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-chocolate-lava-cake",
+      "categoryId": "cat-desserts",
+      "name": "Chocolate Lava Cake",
+      "slug": "chocolate-lava-cake",
+      "price": 210,
+      "description": "Warm individual eggless dark chocolate fondant cake with a flowing molten centre baked to order.",
+      "image": "/images/menu/chocolate-lava-cake.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless recipe · Baked fresh (8 mins)",
+      "customizations": [
+        {
+          "id": "dessert-addons",
+          "name": "Optional Toppings",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "vanilla-gelato",
+              "label": "Eggless Madagascar Vanilla Scoop",
+              "priceDelta": 55
+            },
+            {
+              "id": "hot-fudge",
+              "label": "Warm Belgian Chocolate Ganache",
+              "priceDelta": 40
+            },
+            {
+              "id": "toasted-nuts",
+              "label": "Toasted Almond & Hazelnut Crunch",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-red-velvet-cake",
+      "categoryId": "cat-desserts",
+      "name": "Red Velvet Cake",
+      "slug": "red-velvet-cake",
+      "price": 200,
+      "description": "Moist cocoa-kissed eggless buttermilk sponge layered generously with tangy whipped cream-cheese frosting.",
+      "image": "/images/menu/red-velvet-cake.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless sponge & frosting",
+      "customizations": [
+        {
+          "id": "dessert-addons",
+          "name": "Optional Toppings",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "vanilla-gelato",
+              "label": "Eggless Madagascar Vanilla Scoop",
+              "priceDelta": 55
+            },
+            {
+              "id": "hot-fudge",
+              "label": "Warm Belgian Chocolate Ganache",
+              "priceDelta": 40
+            },
+            {
+              "id": "toasted-nuts",
+              "label": "Toasted Almond & Hazelnut Crunch",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-chocolate-mousse",
+      "categoryId": "cat-desserts",
+      "name": "Chocolate Mousse",
+      "slug": "chocolate-mousse",
+      "price": 180,
+      "description": "Feather-light whipped Belgian dark chocolate mousse set without eggs or gelatine, finished with cacao nibs.",
+      "image": "/images/menu/chocolate-mousse.webp",
+      "available": true,
+      "featured": false,
+      "signature": false,
+      "isVegetarian": true,
+      "isEggless": true,
+      "dietaryNote": "100% Vegetarian · Eggless & gelatine-free",
+      "customizations": [
+        {
+          "id": "dessert-addons",
+          "name": "Optional Toppings",
+          "type": "multiple",
+          "required": false,
+          "options": [
+            {
+              "id": "vanilla-gelato",
+              "label": "Eggless Madagascar Vanilla Scoop",
+              "priceDelta": 55
+            },
+            {
+              "id": "hot-fudge",
+              "label": "Warm Belgian Chocolate Ganache",
+              "priceDelta": 40
+            },
+            {
+              "id": "toasted-nuts",
+              "label": "Toasted Almond & Hazelnut Crunch",
+              "priceDelta": 30
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "title": "Morning Microfoam Pour",
+      "caption": "Single-origin Chikmagalur espresso meeting velvety steamed milk at the Satellite espresso bar.",
+      "category": "Coffee",
+      "image": "/images/hero/atmosphere-pour.webp",
+      "aspect": "tall",
+      "displayOrder": 1
+    },
+    {
+      "id": "gal-2",
+      "title": "The Sunlit Dining Room",
+      "caption": "Warm oak tables, soft linen light, and unhurried morning corners on Sunrise Avenue.",
+      "category": "Interiors",
+      "image": "/images/hero/atmosphere-interior.webp",
+      "aspect": "wide",
+      "displayOrder": 2
+    },
+    {
+      "id": "gal-3",
+      "title": "Laminated Viennoiserie",
+      "caption": "Fresh 100% eggless butter croissants and pain au chocolat pulled straight from the deck oven.",
+      "category": "Pastries",
+      "image": "/images/gallery/gallery-pastry-layers.webp",
+      "aspect": "square",
+      "displayOrder": 3
+    },
+    {
+      "id": "gal-4",
+      "title": "Filter & Espresso Counter",
+      "caption": "Hand-weighed extractions and slow pour-overs crafted cup by cup throughout the day.",
+      "category": "Coffee",
+      "image": "/images/gallery/gallery-espresso-bar.webp",
+      "aspect": "wide",
+      "displayOrder": 4
+    },
+    {
+      "id": "gal-5",
+      "title": "Afternoon Patisserie Table",
+      "caption": "Eggless baked cheesecake, espresso-soaked tiramisu, and freshly brewed black coffee.",
+      "category": "Desserts",
+      "image": "/images/gallery/gallery-dessert-table.webp",
+      "aspect": "tall",
+      "displayOrder": 5
+    },
+    {
+      "id": "gal-6",
+      "title": "Window Seat Rituals",
+      "caption": "Quiet timber seating overlooking the tree-lined street for solo reads and long catch-ups.",
+      "category": "Interiors",
+      "image": "/images/gallery/gallery-cafe-seating.webp",
+      "aspect": "square",
+      "displayOrder": 6
+    },
+    {
+      "id": "gal-7",
+      "title": "Chilled Summer Pours",
+      "caption": "Slow-brewed iced coffee and Spanish lattes poured over hand-cut crystal ice.",
+      "category": "Coffee",
+      "image": "/images/gallery/gallery-iced-coffee-pour.webp",
+      "aspect": "square",
+      "displayOrder": 7
+    },
+    {
+      "id": "gal-8",
+      "title": "Golden Hour Espresso",
+      "caption": "Evening latte art and warm candlelight as Satellite slows down after dusk.",
+      "category": "Atmosphere",
+      "image": "/images/gallery/gallery-latte-art.webp",
+      "aspect": "wide",
+      "displayOrder": 8
+    },
+    {
+      "id": "gal-9",
+      "title": "The Morning Bakery Rack",
+      "caption": "Small-batch trays cooled before doors open at 8:00 AM every day.",
+      "category": "Pastries",
+      "image": "/images/gallery/gallery-bakery-rack.webp",
+      "aspect": "tall",
+      "displayOrder": 9
+    },
+    {
+      "id": "gal-10",
+      "title": "First Light on Sunrise Avenue",
+      "caption": "Quiet tables before the morning rush, scented with roasted Arabica and warm butter.",
+      "category": "Atmosphere",
+      "image": "/images/gallery/gallery-morning-sunlight.webp",
+      "aspect": "square",
+      "displayOrder": 10
+    }
+  ],
+  "siteContent": {
+    "heroHeadline": "Coffee. Pastries. Good Moments.",
+    "heroSubheadline": "100% Vegetarian & Eggless Specialty Café · Satellite, Ahmedabad",
+    "heroDescription": "Small-batch Indian single-origin espresso, 27-layer eggless butter viennoiserie, and warm sourdough plates served in a sunlit corner of Sunrise Avenue.",
+    "promoBannerEnabled": true,
+    "promoBannerText": "Morning Viennoiserie Bake at 8:00 AM daily — Order online for express counter pickup or reserve your window table.",
+    "featuredItemIds": [
+      "item-cappuccino",
+      "item-almond-croissant",
+      "item-spanish-latte",
+      "item-paneer-tikka-sandwich",
+      "item-tiramisu",
+      "item-avocado-toast"
+    ],
+    "signatureItemIds": [
+      "item-butter-croissant",
+      "item-flat-white",
+      "item-tiramisu",
+      "item-masala-chai"
+    ],
+    "seasonalSpecials": [
+      {
+        "id": "spec-1",
+        "title": "Spanish Latte & Almond Croissant Pairing",
+        "subtitle": "Morning House Ritual",
+        "description": "Our condensed-milk iced Spanish Latte alongside a warm twice-baked eggless almond frangipane croissant.",
+        "priceLabel": "From ₹190",
+        "menuItemId": "item-almond-croissant",
+        "image": "/images/menu/almond-croissant.webp"
+      },
+      {
+        "id": "spec-2",
+        "title": "Ceremonial Iced Matcha Latte",
+        "subtitle": "Afternoon Cooler",
+        "description": "First-harvest stone-milled Uji matcha whisked over chilled oat or regular milk for a clean, earthy lift.",
+        "priceLabel": "₹220",
+        "menuItemId": "item-iced-matcha-latte",
+        "image": "/images/menu/iced-matcha-latte.webp"
+      },
+      {
+        "id": "spec-3",
+        "title": "Eggless Espresso Tiramisu",
+        "subtitle": "Evening Patisserie",
+        "description": "House-baked savoiardi drenched in fresh Chikmagalur espresso and cloud-light mascarpone.",
+        "priceLabel": "₹240",
+        "menuItemId": "item-tiramisu",
+        "image": "/images/menu/tiramisu.webp"
+      }
+    ],
+    "testimonials": [
+      {
+        "id": "test-1",
+        "author": "Meera Deshmukh",
+        "role": "Architect, Prahlad Nagar",
+        "quote": "Finding a true flaky almond croissant in Ahmedabad that is completely eggless felt impossible until Brew & Butter opened. Their flat white holds its own against my favourite cafés in Melbourne.",
+        "favoriteItem": "Almond Croissant & Flat White"
+      },
+      {
+        "id": "test-2",
+        "author": "Rohan Patel",
+        "role": "Product Designer, Satellite",
+        "quote": "I work from their window counter twice a week. The Spanish Latte is balanced rather than overly sweet, and the Paneer Tikka Sourdough Sandwich is consistently crisp every single visit.",
+        "favoriteItem": "Spanish Latte & Paneer Tikka Sandwich"
+      },
+      {
+        "id": "test-3",
+        "author": "Ananya & Kabir Shah",
+        "role": "Weekend Regulars, Bodakdev",
+        "quote": "Calm lighting, warm staff, and an eggless tiramisu that actually tastes of freshly pulled espresso rather than sugar. Easily our favourite Saturday morning ritual.",
+        "favoriteItem": "Tiramisu & Cappuccino"
+      }
+    ],
+    "footerTagline": "Crafted daily with cultured butter, single-origin beans, and zero eggs.",
+    "footerNote": "Demonstration portfolio storefront for the fictional café brand Brew & Butter. All prices, orders, and records are fictional demo data."
+  },
+  "settings": {
+    "cafeName": "Brew & Butter",
+    "tagline": "Coffee. Pastries. Good Moments.",
+    "address": "24, Sunrise Avenue, Satellite, Ahmedabad, Gujarat, India",
+    "phone": "1234567890",
+    "email": "hello@brewandbutter.demo",
+    "openingHours": {
+      "weekdays": "Mon – Fri: 8:00 AM – 10:30 PM",
+      "weekends": "Sat – Sun: 8:00 AM – 11:30 PM"
+    },
+    "prepTimeMinutes": 20,
+    "taxRatePercent": 5,
+    "pickupEnabled": true,
+    "pickupSlots": [
+      "08:30 AM",
+      "09:00 AM",
+      "09:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM",
+      "12:00 PM",
+      "12:30 PM",
+      "01:00 PM",
+      "01:30 PM",
+      "02:00 PM",
+      "02:30 PM",
+      "03:00 PM",
+      "03:30 PM",
+      "04:00 PM",
+      "04:30 PM",
+      "05:00 PM",
+      "05:30 PM",
+      "06:00 PM",
+      "06:30 PM",
+      "07:00 PM",
+      "07:30 PM",
+      "08:00 PM",
+      "08:30 PM",
+      "09:00 PM",
+      "09:30 PM",
+      "10:00 PM"
+    ],
+    "deliveryEnabled": false,
+    "deliveryFeeDefault": 50,
+    "deliveryAreas": [
+      {
+        "name": "Satellite",
+        "fee": 35
+      },
+      {
+        "name": "Prahlad Nagar",
+        "fee": 45
+      },
+      {
+        "name": "Bodakdev",
+        "fee": 50
+      },
+      {
+        "name": "Vastrapur",
+        "fee": 50
+      },
+      {
+        "name": "SG Highway",
+        "fee": 65
+      }
+    ],
+    "paymentMethods": {
+      "onlineDemo": true,
+      "cashPickup": true,
+      "upiCafe": true,
+      "cashDelivery": true
+    },
+    "reservationSlots": [
+      "08:30 AM",
+      "09:30 AM",
+      "10:30 AM",
+      "11:30 AM",
+      "12:30 PM",
+      "01:30 PM",
+      "03:00 PM",
+      "04:30 PM",
+      "06:00 PM",
+      "07:30 PM",
+      "08:30 PM",
+      "09:30 PM"
+    ],
+    "maxGuestsPerSlot": 14,
+    "maxPartySize": 8,
+    "blockedDates": []
+  }
+}

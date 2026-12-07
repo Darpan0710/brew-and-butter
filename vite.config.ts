@@ -47,22 +47,7 @@ export default defineConfig(() => {
         workbox: {
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2}'],
           navigateFallback: '/index.html',
-          navigateFallbackDenylist: [/^\/api\//],
           runtimeCaching: [
-            {
-              urlPattern: /\/api\/(bootstrap|menu|site|gallery)/i,
-              handler: 'StaleWhileRevalidate',
-              options: {
-                cacheName: 'brew-butter-menu-cache',
-                expiration: {
-                  maxEntries: 50,
-                  maxAgeSeconds: 60 * 60 * 24 * 7,
-                },
-                cacheableResponse: {
-                  statuses: [0, 200],
-                },
-              },
-            },
             {
               urlPattern: /\/images\/.*\.(webp|jpg|jpeg|png)$/i,
               handler: 'CacheFirst',
