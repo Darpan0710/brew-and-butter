@@ -32,6 +32,9 @@ export function AnimatedMenuToggleIcon({
       <motion.line
         x1="3.5"
         x2="20.5"
+        y1={8.5}
+        y2={8.5}
+        initial={false}
         animate={open ? { y1: 12, y2: 12, rotate: 45 } : { y1: 8.5, y2: 8.5, rotate: 0 }}
         style={{ originX: '12px', originY: '12px' }}
         transition={prefersReduced ? { duration: 0 } : SPRING}
@@ -39,6 +42,9 @@ export function AnimatedMenuToggleIcon({
       <motion.line
         x1="3.5"
         x2="20.5"
+        y1={15.5}
+        y2={15.5}
+        initial={false}
         animate={open ? { y1: 12, y2: 12, rotate: -45 } : { y1: 15.5, y2: 15.5, rotate: 0 }}
         style={{ originX: '12px', originY: '12px' }}
         transition={prefersReduced ? { duration: 0 } : SPRING}

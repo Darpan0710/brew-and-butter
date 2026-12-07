@@ -37,6 +37,8 @@ import type {
 
 export const DEMO_DB_STORAGE_KEY = 'brew_and_butter_demo_db_v1';
 export const DEMO_ADMIN_SESSION_KEY = 'brew_and_butter_demo_admin_session_v1';
+export const LEGACY_BOOTSTRAP_CACHE_KEY = 'brew_and_butter_bootstrap_cache_v1';
+const DEMO_DB_SCHEMA_VERSION = 1;
 const DEMO_SESSION_TTL_MS = 1000 * 60 * 60 * 12; // 12 hours
 
 interface DemoAdminProfile {
@@ -111,21 +113,113 @@ function createInitialDemoDb(): DemoDatabaseState {
   };
 }
 
-function isValidDemoDb(raw: unknown): raw is DemoDatabaseState {
-  if (!raw || typeof raw !== 'object') return false;
+function repairOrMigrateDemoDb(raw: unknown): { state: DemoDatabaseState; repaired: boolean } {
+  const defaults = createInitialDemoDb();
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
+    return { state: defaults, repaired: true };
+  }
+
   const d = raw as Partial<DemoDatabaseState>;
-  return (
-    d.version === 1 &&
+  let repaired = d.version !== DEMO_DB_SCHEMA_VERSION;
+
+  const validCategories =
     Array.isArray(d.categories) &&
     d.categories.length > 0 &&
+    d.categories.every((c) => c && typeof c.id === 'string' && typeof c.slug === 'string' && typeof c.name === 'string')
+      ? d.categories
+      : (repaired = true, defaults.categories);
+
+  const validMenuItems =
     Array.isArray(d.menuItems) &&
-    Array.isArray(d.orders) &&
-    Array.isArray(d.reservations) &&
+    d.menuItems.length > 0 &&
+    d.menuItems.every((m) => m && typeof m.id === 'string' && typeof m.categoryId === 'string' && typeof m.name === 'string')
+      ? d.menuItems
+      : (repaired = true, defaults.menuItems);
+
+  const validGallery =
     Array.isArray(d.gallery) &&
-    Boolean(d.siteContent && typeof d.siteContent === 'object') &&
-    Boolean(d.settings && typeof d.settings === 'object') &&
-    Boolean(d.adminProfile && typeof d.adminProfile.email === 'string')
-  );
+    d.gallery.length > 0 &&
+    d.gallery.every((g) => g && typeof g.id === 'string' && typeof g.image === 'string')
+      ? d.gallery
+      : (repaired = true, defaults.gallery);
+
+  const validOrders = Array.isArray(d.orders) ? d.orders : (repaired = true, defaults.orders);
+  const validReservations = Array.isArray(d.reservations)
+    ? d.reservations
+    : (repaired = true, defaults.reservations);
+
+  const validSiteContent: SiteContent =
+    d.siteContent && typeof d.siteContent === 'object' && typeof d.siteContent.heroHeadline === 'string'
+      ? {
+          ...defaults.siteContent,
+          ...d.siteContent,
+          seasonalSpecials: Array.isArray(d.siteContent.seasonalSpecials)
+            ? d.siteContent.seasonalSpecials
+            : defaults.siteContent.seasonalSpecials,
+          testimonials: Array.isArray(d.siteContent.testimonials)
+            ? d.siteContent.testimonials
+            : defaults.siteContent.testimonials,
+          featuredItemIds: Array.isArray(d.siteContent.featuredItemIds)
+            ? d.siteContent.featuredItemIds
+            : defaults.siteContent.featuredItemIds,
+          signatureItemIds: Array.isArray(d.siteContent.signatureItemIds)
+            ? d.siteContent.signatureItemIds
+            : defaults.siteContent.signatureItemIds,
+        }
+      : (repaired = true, defaults.siteContent);
+
+  const validSettings: StoreSettings =
+    d.settings && typeof d.settings === 'object' && typeof d.settings.cafeName === 'string'
+      ? {
+          ...defaults.settings,
+          ...d.settings,
+          openingHours: {
+            ...defaults.settings.openingHours,
+            ...(d.settings.openingHours || {}),
+          },
+          paymentMethods: {
+            ...defaults.settings.paymentMethods,
+            ...(d.settings.paymentMethods || {}),
+          },
+          pickupSlots:
+            Array.isArray(d.settings.pickupSlots) && d.settings.pickupSlots.length > 0
+              ? d.settings.pickupSlots
+              : defaults.settings.pickupSlots,
+          deliveryAreas: Array.isArray(d.settings.deliveryAreas)
+            ? d.settings.deliveryAreas
+            : defaults.settings.deliveryAreas,
+          reservationSlots:
+            Array.isArray(d.settings.reservationSlots) && d.settings.reservationSlots.length > 0
+              ? d.settings.reservationSlots
+              : defaults.settings.reservationSlots,
+          blockedDates: Array.isArray(d.settings.blockedDates)
+            ? d.settings.blockedDates
+            : defaults.settings.blockedDates,
+        }
+      : (repaired = true, defaults.settings);
+
+  const validAdmin: DemoAdminProfile =
+    d.adminProfile &&
+    typeof d.adminProfile.id === 'string' &&
+    typeof d.adminProfile.email === 'string' &&
+    typeof d.adminProfile.password === 'string'
+      ? d.adminProfile
+      : (repaired = true, defaults.adminProfile);
+
+  return {
+    state: {
+      version: DEMO_DB_SCHEMA_VERSION,
+      categories: validCategories,
+      menuItems: validMenuItems,
+      orders: validOrders,
+      reservations: validReservations,
+      gallery: validGallery,
+      siteContent: validSiteContent,
+      settings: validSettings,
+      adminProfile: validAdmin,
+    },
+    repaired,
+  };
 }
 
 function readDemoDb(): DemoDatabaseState {
@@ -137,13 +231,22 @@ function readDemoDb(): DemoDatabaseState {
     return memoryFallbackDb;
   }
 
+  // Clean up obsolete pre-migration bootstrap cache key if left over from an earlier deploy
+  try {
+    storage.removeItem(LEGACY_BOOTSTRAP_CACHE_KEY);
+  } catch {
+    // ignore
+  }
+
   try {
     const raw = storage.getItem(DEMO_DB_STORAGE_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
-      if (isValidDemoDb(parsed)) {
-        return parsed;
+      const { state, repaired } = repairOrMigrateDemoDb(parsed);
+      if (repaired) {
+        writeDemoDb(state);
       }
+      return state;
     }
   } catch {
     // Corrupted JSON falls back cleanly to initial seed data below
@@ -556,6 +659,14 @@ function validateSettingsPatch(incomingRaw: unknown, current: StoreSettings): St
 }
 
 export const demoStore = {
+  // ---------- Demo Data Reset (for local testing) ----------
+  async resetDemoData(): Promise<BootstrapPayload> {
+    const fresh = createInitialDemoDb();
+    writeDemoDb(fresh);
+    writeAdminSession(null);
+    return this.getBootstrap();
+  },
+
   // ---------- Public Storefront ----------
   async getBootstrap(): Promise<BootstrapPayload> {
     const db = readDemoDb();

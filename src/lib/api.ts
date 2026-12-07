@@ -80,6 +80,8 @@ export const api = {
   getAdminSettings: () => demoStore.getAdminSettings(),
 
   updateAdminSettings: (payload: Partial<StoreSettings>) => demoStore.updateAdminSettings(payload),
+
+  resetDemoData: () => demoStore.resetDemoData(),
 };
 
 export function formatINR(amount: number): string {

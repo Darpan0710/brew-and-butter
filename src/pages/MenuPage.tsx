@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { useStore } from '../context/StoreContext';
@@ -35,6 +35,10 @@ export function MenuPage() {
 
   const initialCat = searchParams.get('category') || 'all';
   const [activeCategory, setActiveCategory] = useState(initialCat);
+
+  useEffect(() => {
+    setActiveCategory(searchParams.get('category') || 'all');
+  }, [searchParams]);
   const [hoveredCategoryId, setHoveredCategoryId] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [onlyAvailable, setOnlyAvailable] = useState(false);
